@@ -1,16 +1,11 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/6dc121ea3545e01bff2c4dfa0551da5404c2dfa2...e3c9174d0a82c67b793f21b43380596a8db6934f)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/e3c9174d0a82c67b793f21b43380596a8db6934f...447fc03789fea3596c6d94ef8bd44d19791302e6)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-e3c9174|uwei|2026-11-29|luci: fix SS-Rust IPv6 TProxy listener address (#4527)
-9f703eb|A-BO|2026-11-28|luci: skip a redundant dnsmasq restart when restarting PassWall
-617506b|A-BO|2026-11-27|luci: adjust
-3882b66|A-BO|2026-11-27|luci: fix sing-box DNS resolver selection for dynamic ECH
-8f501e6|A-BO|2026-11-27|luci: batch firewall cleanup for nftables and iptables
-92d42c4|A-BO|2026-11-27|luci: optimize
+447fc03|lwbwrt|2026-11-29|luci: improve rule list save redirect
 
 </details>
 
