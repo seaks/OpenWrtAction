@@ -1,0 +1,12 @@
+<details> <summary> <b>openwrt-bandix 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/timsaya/openwrt-bandix/compare/0760d1f5b52d1a2317dfd171ab00fe6543a9a0c4...e9173f102306a447764b65a2a621bccd524c8c00)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+e9173f1|stefanlei|2026-11-28|Revert "Update bandix to version null"
+3b0f80a|GitHub Action|2026-11-27|Update bandix to version null
+
+</details>
+
