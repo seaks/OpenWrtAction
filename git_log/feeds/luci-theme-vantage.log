@@ -1,0 +1,18 @@
+<details> <summary> <b>luci-theme-vantage 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/a2e2eec03371fcd48824892301604bda8813d419...b166c48591ca333d488d36a906d79ef69959ca8f)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+b166c48|anothaDev|2026-12-01|Release manifest for v1.3.0 (#193)
+4fa90b3|anothaDev|2026-12-01|Release 1.3.0: a Tailscale tile add-on, a UPnP tile, clients grouped by network, client rates every 2 s, Qualcomm station counters (#192)
+e66f0fd|anothaDev|2026-12-01|1.3.0 batch: a Tailscale tile add-on, a UPnP tile, networks that lead to their ports, clients grouped by network (#191)
+ac668ad|milkman|2026-12-02|Count Wi-Fi client traffic on Qualcomm qcawificfg80211 radios (#182)
+101514e|anothaDev|2026-12-01|Release manifest for v1.2.3 (#190)
+332cc2f|anothaDev|2026-12-01|Release 1.2.3: the uplink by its switch port on swconfig switches, wired devices without a bridge, a fixed-width font of the theme's own (#189)
+c9f0780|anothaDev|2026-12-01|Theme: a fixed-width font of its own (#186), a description with controls stays whole (#184) (#187)
+ff30507|anothaDev|2026-11-30|Uplink by its switch port on swconfig switches (#166), wired hosts without a bridge (#178) (#183)
+
+</details>
+

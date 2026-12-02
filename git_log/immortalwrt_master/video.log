@@ -1,0 +1,20 @@
+<details> <summary> <b>video 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/openwrt/video/compare/aa12a26a06b151429b7f0dea4144e9eb75b9bde8...cad79c97f6aa54949a9a5846a8fb69924bc034e8)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+cad79c9|Daniel Golle|2026-11-29|mesa: drop on-target LLVM build if not needed
+5744d47|Daniel Golle|2026-11-29|sdl3: install the test data outside /usr/libexec
+a60d71a|Daniel Golle|2026-11-24|sdl3: depend on libpulse instead of pulseaudio
+9039522|Daniel Golle|2026-11-24|sdl3: update to 3.4.20
+00d36f1|Daniel Golle|2026-11-24|kmscon: update to 10.1.2
+0c175a0|Daniel Golle|2026-11-24|libtsm: update to 4.8.0
+b85cbfc|Daniel Golle|2026-11-24|weston: update to 16.0.2
+7444913|Daniel Golle|2026-11-24|wayland-protocols: update to 1.50
+84f658b|Daniel Golle|2026-11-24|harfbuzz: update to 15.2.0
+cbc116a|Daniel Golle|2026-11-13|wayland: move XDG_RUNTIME_DIR snippet to /usr/lib/profile.d
+
+</details>
+
