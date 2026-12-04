@@ -1,14 +1,12 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/447fc03789fea3596c6d94ef8bd44d19791302e6...7b42a315d8cf94790cc2f6cac0db530f2ad6e453)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/7b42a315d8cf94790cc2f6cac0db530f2ad6e453...74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-7b42a31|lwbwrt|2026-12-01|luci: bump 26.12.1
-149c63c|lwbwrt|2026-12-01|luci: fix redundant TCP DNS proxy rules for sing-box and Xray
-9984726|lwbwrt|2026-12-01|luci: Avoid Tailscale fwmark conflicts
-d89ae2e|lwbwrt|2026-11-30|luci: add masque xmux in xray
+74103b6|lwbwrt|2026-12-02|luci: support custom GitHub proxy URLs
+bd52ae7|lwbwrt|2026-12-02|luci: add GitHub proxy support to rule updates
 
 </details>
 
