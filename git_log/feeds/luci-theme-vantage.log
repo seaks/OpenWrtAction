@@ -1,0 +1,13 @@
+<details> <summary> <b>luci-theme-vantage 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/f1f4d2c80d17e62ebc3a1a20e319f3c3594a01c3...ad03ef833f2b2c9c449d4aee4c108980fd33bed0)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+ad03ef8|anothaDev|2026-12-04|Release manifest for v1.3.1 (#202)
+b8af314|anothaDev|2026-12-04|Release 1.3.1: port names and details, Tailscale routes of other devices, System Log scroll on phones, fixes (#201)
+3738615|anothaDev|2026-12-04|1.3.1: fixes from the release review (#200)
+
+</details>
+
