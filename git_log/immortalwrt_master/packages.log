@@ -1,0 +1,27 @@
+<details> <summary> <b>packages 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/immortalwrt/packages/compare/7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c...aac448d2694378962936c3f2b5cb5b45b68f489f)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+b54c4d497|Daniel Golle|2026-11-27|ffmpeg: let libffmpeg provide libffmpeg-mini
+8895e5006|Robert Foss|2026-11-10|bird-babel-collector: add new package
+ffd8c632e|Bruce Chen|2026-12-09|aliyun-cli: update to 3.6.1
+ce4f4e97b|Hauke Mehrtens|2026-11-28|lora-gateway-hal: use aggregate initializers for register bytes
+fe956a7c2|Hauke Mehrtens|2026-11-28|gnunet: remove incompatible getenv declaration
+34da6ee32|Josef Schlehofer|2026-12-04|postgresql: update to 18.7
+b4203f9cc|Daniel Golle|2026-11-13|openvpn-easy-rsa: move profile snippet to /usr/lib/profile.d
+07c0d4583|Francesco Benini|2026-12-08|keepalived: replace fixed sleep with polling in rpcd dump
+236e958b2|John Audia|2026-12-08|snort3: update to 3.13.3.0
+2d4691080|Roberto Andrei Bolda|2026-12-08|python-zope-interface: bump to 8.7
+c12f0f801|Roberto Andrei Bolda|2026-12-08|python-greenlet: bump to 3.5.6
+81dd77990|Roberto Andrei Bolda|2026-12-08|python-maxminddb: bump to 3.3.0
+16a5aa954|Roberto Andrei Bolda|2026-12-07|python-paho-mqtt: bump to 2.2.0
+1545f0e2c|Roberto Andrei Bolda|2026-12-07|python-idna: bump to 3.21
+e3213abea|Roberto Andrei Bolda|2026-12-07|python-argcomplete: bump to 3.8.0
+
+> 共 218 条提交，仅展示前 15 条，[查看完整对比](https://github.com/immortalwrt/packages/compare/7a34fbb3596b47fd6d6438263f2d3d578c8f5c7c...aac448d2694378962936c3f2b5cb5b45b68f489f)。
+
+</details>
+

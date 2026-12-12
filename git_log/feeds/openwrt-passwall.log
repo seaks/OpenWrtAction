@@ -1,0 +1,14 @@
+<details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e...4c8de81e885adbf8c081549a7569fe7081a42c43)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+4c8de81|lwb1978|2026-12-11|luci: add maxRTT to Xray leastLoad balancer
+799bda6|David Mandy|2026-12-10|luci:  move LAN auto direct option to Forwarding Settings
+9024cd9|David Mandy|2026-12-10|luci: add option to toggle LAN IP auto direct
+1eb5502|lwbwrt|2026-12-08|luci: migrate Xray mux settings to Multiplex
+
+</details>
+

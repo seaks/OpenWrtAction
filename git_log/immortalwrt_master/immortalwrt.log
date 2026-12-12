@@ -1,0 +1,27 @@
+<details> <summary> <b>immortalwrt 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/immortalwrt/immortalwrt/compare/73bc086a62f951d96e5d7404f04c4d73e141cad2...fd1d588c866204832bd7dbefd1c22add17128454)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+fd1d588c8|Tianling Shen|2026-12-11|odhcp6c: refresh bindings after on-link prefix changes
+b58559f12|Hannu Nyman|2026-12-06|uhttpd: harden default keygen ECC curve (P-384)
+57524f5e6|Hauke Mehrtens|2026-08-11|uci: update to Git HEAD (2026-03-12)
+82ca77ea3|Hauke Mehrtens|2026-11-30|gdb: update to 18.1
+e39af0b72|Hauke Mehrtens|2026-11-30|toolchain: gdb: update to 18.1
+17924302c|Hauke Mehrtens|2026-12-08|ucode: update to Git HEAD (2026-11-30)
+fe55ac433|Hauke Mehrtens|2026-12-08|firmware-utils: update to Git HEAD (2026-12-07)
+59d04cd0e|Hauke Mehrtens|2026-12-08|libffi: update to 3.8.3
+16931102f|Hauke Mehrtens|2026-11-30|libpcap: update to 1.11.1
+e2bc806f5|Hauke Mehrtens|2026-11-30|libcap: update to 2.78
+458542463|Hauke Mehrtens|2026-12-08|trace-cmd: remove the empty trace-cmd-extra package
+918be1ed6|Hauke Mehrtens|2026-11-30|trace-cmd: update to 3.4
+d82cbe72d|Hauke Mehrtens|2026-12-08|libtracefs: install files from the install directory
+6e3133e55|Hauke Mehrtens|2026-11-30|libtracefs: update to 1.8.4
+f266ec931|Hauke Mehrtens|2026-11-30|libtraceevent: update to 1.9.1
+
+> 共 630 条提交，仅展示前 15 条，[查看完整对比](https://github.com/immortalwrt/immortalwrt/compare/73bc086a62f951d96e5d7404f04c4d73e141cad2...fd1d588c866204832bd7dbefd1c22add17128454)。
+
+</details>
+
