@@ -1,13 +1,12 @@
 <details> <summary> <b>openwrt-passwall-packages 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/009e8168cbbe1262f6cb65a385a28c9b1d82ae66...21737c8705fee0f8deaf95acc024fce5038b68cd)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/21737c8705fee0f8deaf95acc024fce5038b68cd...aa4d4d7cc8b3e3dc954abbe736c07dc51080a35d)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-21737c8|David Mandy|2026-12-11|sing-box: update to 1.14.9 (#794)
-b404219|David Mandy|2026-12-11|v2ray-geoip: update to 202612100020 (#796)
-2744fb5|David Mandy|2026-12-11|v2ray-geosite: update to 202612102204 (#795)
+aa4d4d7|David Mandy|2026-12-16|hysteria: update to 2.14.1 (#798)
+c3dc849|David Mandy|2026-12-13|smartdns-webui: update to aff2643 (#797)
 
 </details>
 

@@ -1,14 +1,20 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/74103b6b1f790a7afa64f8bf4bcd0a4030e4df0e...4c8de81e885adbf8c081549a7569fe7081a42c43)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4c8de81e885adbf8c081549a7569fe7081a42c43...bb0a007a778ab643c4b9a700c89f21316664d696)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-4c8de81|lwb1978|2026-12-11|luci: add maxRTT to Xray leastLoad balancer
-799bda6|David Mandy|2026-12-10|luci:  move LAN auto direct option to Forwarding Settings
-9024cd9|David Mandy|2026-12-10|luci: add option to toggle LAN IP auto direct
-1eb5502|lwbwrt|2026-12-08|luci: migrate Xray mux settings to Multiplex
+bb0a007|lwbwrt|2026-12-16|luci: show PassWall resource usage on homepage
+ffe4bee|lwbwrt|2026-12-16|luci: optimize batch node deletion and socks configuration removal
+907646b|lwbwrt|2026-12-16|luci: Refresh lan sets when LAN CIDRs change
+0b11213|lwbwrt|2026-12-15|luci: Reuse parseURL for subscription links
+e4b4564|lwbwrt|2026-12-13|luci: bump 26.12.13
+4d5088a|lwbwrt|2026-12-13|luci: mux is compatible with older versions of xray
+44d7e44|lwbwrt|2026-12-13|luci: add proxy mode presets to global and ACL settings
+aa423a8|lwbwrt|2026-12-13|luci: Fix node list Save & Apply feedback
+9b67d24|lwbwrt|2026-12-13|luci: add QUIC sniff fallback rule in sing-box
+743a366|wybb|2026-12-12|luci: Improve DNS dynamic nftset update performance (#4530)
 
 </details>
 

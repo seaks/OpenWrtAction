@@ -1,11 +1,11 @@
 <details> <summary> <b>openwrt-bandix 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/timsaya/openwrt-bandix/compare/e9173f102306a447764b65a2a621bccd524c8c00...597145bbef4a704dc56278548e8e3a05327d3869)  
+#### [:mega: 更新日志.](https://github.com/timsaya/openwrt-bandix/compare/597145bbef4a704dc56278548e8e3a05327d3869...36b666a231a2bf0cf254c4c1c2da952a49912ad8)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-597145b|GitHub Action|2026-12-11|Update bandix to version null
+caa6880|htcnokia|2026-12-13|Fix Bandix version update and release permissions
 
 </details>
 

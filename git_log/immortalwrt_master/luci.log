@@ -1,27 +1,27 @@
 <details> <summary> <b>luci 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/immortalwrt/luci/compare/6839c87b4da0e8274ab6c0948e688c26447c1547...f510ed8fb75c05df11f00b660bf8a45364b56ac6)  
+#### [:mega: 更新日志.](https://github.com/immortalwrt/luci/compare/f510ed8fb75c05df11f00b660bf8a45364b56ac6...5ee584a3bab1e8766c1adc9e0aae260ee766584d)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-57e24653|Aethersailor|2026-12-01|luci-theme-argon: bump to 3.2.0
-beb24a0b|Saxon Sun|2026-11-28|luci-app-rtp2httpd: drop zerocopy_on_send
-60bc9156|Florian Eckert|2026-12-04|luci-app-acl: allow to deny access to luci-mod-status-index
-7c2dbbb1|Florian Eckert|2026-12-04|luci-base: show access denied page if no menu page is accessible
-b74b7720|Florian Eckert|2026-12-02|luci-mod-system: drop ACL dependency of administration menu
-843b6ae5|Florian Eckert|2026-12-02|luci-base: resolve start page after login with the session
-ca2c3443|Lucas Albers|2026-12-06|luci-base: clone table rows after parsing the form
-925bc56c|Lucas Albers|2026-12-06|luci-app-keepalived: report notification script read errors
-59a64516|Roc Lai|2026-12-06|luci-app-frp: add service switches
-79920cc1|Hosted Weblate|2026-12-05|Translated using Weblate (Korean)
-e3a7defa|David Härdeman|2026-11-13|luci-mod-network: disallow RA server mode on upstream tunnels
-bffc5faf|David Härdeman|2026-12-03|luci-base: dispatcher: 404 below an unsatisfied menu node
-f5722d1c|David Härdeman|2026-11-28|rpcd-mod-luci: bump version
-45681208|David Härdeman|2026-11-29|luci-mod-dashboard: leave out self-generated addresses
-8b578993|David Härdeman|2026-11-21|luci-mod-status: separate self-generated IPv6 addresses
+cd08d963|Dirk Brenken|2026-12-13|luci-app-banip: release 2.0.0
+ad216e97|David Woodhouse|2026-12-14|luci-app-lxc: close the ubus connection of lxc_action
+78cb8554|David Woodhouse|2026-12-12|luci.mk: do not carry group or other write permission into packages
+db453b7b|David Woodhouse|2026-12-12|luci-base: close the ubus connection of getOdhcp6cStats
+7b326b8b|Interesting Gang|2026-12-03|luci-app-passwall: bump to 26.12.13
+87d7143d|Lucas Albers|2026-11-23|luci-app-nlbwmon: do not block display load on OUI fetch
+0a6a0a49|Lucas Albers|2026-11-23|luci-mod-status: skip iwinfo on non-wireless netdevs
+1f499f0e|Martin Schiller|2026-11-30|luci-mod-network: default the frame protection like wifi-scripts
+151e3754|Karol Kosek|2026-12-04|luci-proto-qmi: set the default value of pdptype to ipv4 from ipv4v6
+72c9dbc1|Jo-Philipp Wich|2026-12-09|luci-mod-network: allow underscores in any position of CNAME labels
+e6d86598|Jo-Philipp Wich|2026-12-09|luci-app-package-manager: rebuild the language list on refresh
+afdf9f60|Jo-Philipp Wich|2026-12-09|luci-base: firewall: update NAT sections when renaming or deleting zones
+e254ceb3|Jo-Philipp Wich|2026-12-09|luci-proto-wireguard: derive allowed IPs of an imported peer from its address
+4c375aeb|Lucas Albers|2026-12-12|luci-mod-network: consider configured addresses for static lease validation
+fc11a3cd|Lucas Albers|2026-12-13|luci-app-p910nd: restrict the printer discovery ACL
 
-> 共 137 条提交，仅展示前 15 条，[查看完整对比](https://github.com/immortalwrt/luci/compare/6839c87b4da0e8274ab6c0948e688c26447c1547...f510ed8fb75c05df11f00b660bf8a45364b56ac6)。
+> 共 157 条提交，仅展示前 15 条，[查看完整对比](https://github.com/immortalwrt/luci/compare/f510ed8fb75c05df11f00b660bf8a45364b56ac6...5ee584a3bab1e8766c1adc9e0aae260ee766584d)。
 
 </details>
 

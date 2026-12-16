@@ -1,21 +1,27 @@
 <details> <summary> <b>luci-theme-vantage 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/ad03ef833f2b2c9c449d4aee4c108980fd33bed0...b0f14f6703bf27a628d6a3f0dca8dffd6a9abab6)  
+#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/b0f14f6703bf27a628d6a3f0dca8dffd6a9abab6...5d1c3fe18518de4db8fa5ddbfd7d7d217ff09067)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-b0f14f6|anothaDev|2026-12-11|Release manifest for v1.3.4 (#246)
-806b170|anothaDev|2026-12-11|Release 1.3.4: fixes from the release review, and the version (#245)
-1449de6|Avi|2026-12-11|Wired hosts: keep a crowded bridge's dump for FDB_DUMP_S too (#244)
-982c3d4|anothaDev|2026-12-11|1.3.4 batch: access points in a row, Top talkers, VLAN filter, UPnP tile, dashboard modules (#231)
-26491ce|anothaDev|2026-12-08|Release manifest for v1.3.3 (#227)
-10ce03d|anothaDev|2026-12-08|Release 1.3.3: Text size, iStoreOS palettes, this device's addresses, vendor-driver clients, fixes (#222)
-933c627|anothaDev|2026-12-08|Text sizes follow the browser's font size setting (#208) (#212)
-7d29dc3|anothaDev|2026-12-08|Release manifest for v1.3.2 (#211)
-b02b435|anothaDev|2026-12-08|Release 1.3.2: fixes from the release review, and the version (#210)
-9988faf|Avi|2026-12-08|Solid top and bottom bars on iPhones and iPads, for Safari 26's own bars (#199)
-c17fd6b|anothaDev|2026-12-07|1.3.2 batch: Top talkers with paired access points' clients (#204), table headers in an app's own scroller (#206), UPnP tile on an error reply (#205) (#207)
+5d1c3fe|Avi|2026-12-15|Add a toggle that hides details for screenshots (#286)
+00f9fb2|Avi|2026-12-15|Show the cause of the last kernel crash on the dashboard (#285)
+e473726|Avi|2026-12-15|Let the router's pages open from the home screen like an app (#288)
+4955c68|ChAdi|2026-12-14|Show secondary WAN live rates and physical link speed in the network path (#276)
+75d5e56|Avi|2026-12-14|Network path: keep the gateway, link and device columns their labels' width (#282)
+67ca726|Avi|2026-12-14|Keep an outline on focused fields under forced colours (#279)
+21a9527|Avi|2026-12-14|Network path: drop the address column before it cuts the names (#281)
+75ffbfd|Avi|2026-12-14|Detail cards: let a value that is too wide break instead of spilling (#280)
+fa4942f|Avi|2026-12-14|Dashboard flow dots: step every dot of every wire on one 50 ms grid (#277)
+c607540|Avi|2026-12-14|Clients list: give a keyboard-focused row a ring, not only a tint (#278)
+4b4a42c|Avi|2026-12-14|Wired hosts: place a host on a bridge without VLAN filtering by its address (#284)
+472aae8|anothaDev|2026-12-13|Release manifest for v1.3.8 (#274)
+d14ffb1|anothaDev|2026-12-13|Release 1.3.8: bump package versions and date changelog (#273)
+9c4df06|anothaDev|2026-12-13|Normalize payload-free ubus [0] replies for wireless and host hints (#271) (#272)
+007392c|anothaDev|2026-12-13|Release manifest for v1.3.7 (#269)
+
+> 共 28 条提交，仅展示前 15 条，[查看完整对比](https://github.com/anothaDev/luci-theme-vantage/compare/b0f14f6703bf27a628d6a3f0dca8dffd6a9abab6...5d1c3fe18518de4db8fa5ddbfd7d7d217ff09067)。
 
 </details>
 
