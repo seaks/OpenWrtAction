@@ -1,20 +1,17 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4c8de81e885adbf8c081549a7569fe7081a42c43...bb0a007a778ab643c4b9a700c89f21316664d696)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/bb0a007a778ab643c4b9a700c89f21316664d696...ed2cd8f461e1b120384430ebd9b7d6f10979b5fc)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-bb0a007|lwbwrt|2026-12-16|luci: show PassWall resource usage on homepage
-ffe4bee|lwbwrt|2026-12-16|luci: optimize batch node deletion and socks configuration removal
-907646b|lwbwrt|2026-12-16|luci: Refresh lan sets when LAN CIDRs change
-0b11213|lwbwrt|2026-12-15|luci: Reuse parseURL for subscription links
-e4b4564|lwbwrt|2026-12-13|luci: bump 26.12.13
-4d5088a|lwbwrt|2026-12-13|luci: mux is compatible with older versions of xray
-44d7e44|lwbwrt|2026-12-13|luci: add proxy mode presets to global and ACL settings
-aa423a8|lwbwrt|2026-12-13|luci: Fix node list Save & Apply feedback
-9b67d24|lwbwrt|2026-12-13|luci: add QUIC sniff fallback rule in sing-box
-743a366|wybb|2026-12-12|luci: Improve DNS dynamic nftset update performance (#4530)
+ed2cd8f|lwbwrt|2026-12-21|luci: respect theme layout for component update rows
+a84a571|YourLi|2026-12-20|luci: fix node selector responsive width collapse and multivalue height overflow
+14260ba|lwbwrt|2026-12-19|luci: add shunt node tips to FAQ
+e8429ca|lwbwrt|2026-12-19|luci: adjust DNS handling when using shunt nodes
+311ca33|YourLi|2026-12-18|luci: pin dropdown search bar and scope scrollbar to node list
+3eb36ed|Terry Tang|2026-12-17|luci: add XUDP policy for multiplex in Xray (#4538)
+397fd53|lwbwrt|2026-12-17|luci: optimize
 
 </details>
 

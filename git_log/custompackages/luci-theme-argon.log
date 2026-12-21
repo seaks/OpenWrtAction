@@ -1,0 +1,25 @@
+<details> <summary> <b>luci-theme-argon 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/seaks/luci-theme-argon/compare/7e3eefb6abb18206c0cdafa65ab12ac11e29178f...0968f7ab22571b45ab28b3950b566740dc303062)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+0968f7a|jerrykuku|2026-12-16|fix(connections): keep the scroll position during table refreshes
+0426835|jerrykuku|2026-12-16|fix(login): restore the regular hostname weight and color
+e321802|jerrykuku|2026-12-16|fix(forms): distinguish disabled fields and placeholder hints
+a21343e|jerrykuku|2026-12-14|fix(theme): show hyphens in hostnames
+f93808a|github-actions[bot]|2026-12-14|docs: sync release notes for v3.2.2
+435760b|jerrykuku|2026-12-14|release: v3.2.2
+53cee83|jerrykuku|2026-12-14|fix(overview): keep NSS readings visible on narrow screens
+18aebbe|jerrykuku|2026-12-09|fix(theme): restore white text and icons on accent backgrounds
+e570cb3|github-actions[bot]|2026-12-08|docs: sync release notes for v3.2.1
+2d62d7f|jerrykuku|2026-12-08|release: v3.2.1
+bd41b59|jerrykuku|2026-12-08|fix(theme): correct content focus outline and SSR status spacing
+f3dfefb|jerrykuku|2026-12-03|fix(theme): restore spacing before legacy CBI form actions
+92a1dc1|jerrykuku|2026-12-03|fix(theme): restore white labels on default primary buttons
+8897bca|jerrykuku|2026-12-01|fix(theme): stabilize sidebar layout and restore default highlights
+cd94d92|Action Bot|2026-11-18|Update argon-config.po
+
+</details>
+
