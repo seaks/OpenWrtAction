@@ -1,0 +1,24 @@
+<details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/ed2cd8f461e1b120384430ebd9b7d6f10979b5fc...bb5fc7c88a826a9fac4d3a018cee0d4e152ca696)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+bb5fc7c|lwbwrt|2026-12-25|luci: create missing nftables base chains when the table already exists
+6c8171c|lwbwrt|2026-12-25|luci: fix node URL tests when the service is stopped
+8eaf555|lwbwrt|2026-12-25|luci: simplify transparent proxy detection
+587c2a0|Flynn|2026-12-25|luci: use flat settings for the DNS SOCKS outbound (Xray 26.12.22+) (#4542)
+c6f8a8a|lwbwrt|2026-12-25|luci: query installed APK version offline and load app version asynchronously
+107cfc6|lwbwrt|2026-12-24|luci: make node IP bypass optional
+67d03eb|lwbwrt|2026-12-24|luci: run proxy processes with dedicated GID to prevent routing loops
+e149cd1|lwbwrt|2026-12-24|luci: unify direct command execution and bypass proxy for node ping tests
+afa01c9|lwbwrt|2026-12-24|luci: allow stopping disabled services during subscription and rule updates
+745dd76|lwbwrt|2026-12-24|luci: retain the latest 500 log lines instead of clearing the entire log
+becd819|lwbwrt|2026-12-23|luci: migrate Xray to Freedom firewall and remove legacy Mux support
+d8bd51d|lwbwrt|2026-12-23|luci: add branding guidelines and version source checks to bug reports
+1a3ce4c|lwbwrt|2026-12-22|luci: fix sing-box DNS resolution and detour for IPv6-only WireGuard nodes
+77225ad|lwbwrt|2026-12-22|luci: respect XHTTP download DNS settings and inherit node-specific DNS when configured
+
+</details>
+

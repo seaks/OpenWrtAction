@@ -1,0 +1,15 @@
+<details> <summary> <b>luci-theme-vantage 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/11453959917cfeff98972171352b6e59e8f43d18...ddccdf3108eebf44edc9e320734b8a24f5a98160)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+ddccdf3|anothaDev|2026-12-23|Check navigation and icon labels in every Vantage catalogue (#341)
+5cd6987|Misaka Master|2026-12-23|Close the ubus connection after each wireless status poll (#343)
+37e855c|anothaDev|2026-12-22|Test Low-power dashboard polling and chart recovery (#342)
+bc64923|RChefo|2026-12-22|Explain client icons and demo tiles in dashboard troubleshooting (#340)
+a0fadf6|Freddy Lin|2026-12-22|Add Traditional Chinese translations for all six packages (#338)
+
+</details>
+

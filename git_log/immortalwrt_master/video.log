@@ -1,0 +1,12 @@
+<details> <summary> <b>video 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/openwrt/video/compare/8bdd129485b718a7a9534e0e153c62facb1a0ed4...dcc17f1e849233246aac8f3233e0a2e04213f993)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+dcc17f1|Daniel Golle|2026-12-20|intel-media-driver: add new package
+8b6084b|Daniel Golle|2026-12-20|gmmlib: add new package
+
+</details>
+

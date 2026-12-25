@@ -1,0 +1,12 @@
+<details> <summary> <b>routing 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/openwrt/routing/compare/ea8633da9c461a9bdc62a0323439d31180762e03...e6ce3af430da766998bcc8c4f6126e2892f60743)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+c012009|Josef Schlehofer|2026-08-06|vis: fix revision info in binary and add test-version.sh
+5595e03|Josef Schlehofer|2026-08-06|batmand: drop the unused EXTRA_CFLAGS
+
+</details>
+
