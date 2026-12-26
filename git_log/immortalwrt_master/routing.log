@@ -1,12 +1,27 @@
 <details> <summary> <b>routing 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/openwrt/routing/compare/ea8633da9c461a9bdc62a0323439d31180762e03...e6ce3af430da766998bcc8c4f6126e2892f60743)  
+#### [:mega: 更新日志.](https://github.com/openwrt/routing/compare/e6ce3af430da766998bcc8c4f6126e2892f60743...519acc39b13a55272937b13dee6c837c9dba1a8d)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-c012009|Josef Schlehofer|2026-08-06|vis: fix revision info in binary and add test-version.sh
-5595e03|Josef Schlehofer|2026-08-06|batmand: drop the unused EXTRA_CFLAGS
+847bed1|Josef Schlehofer|2026-12-26|batmand: don't restart twice when an interface comes back
+5dd234e|Josef Schlehofer|2026-12-26|batmand: ignore the address of a device that is down
+d3453ac|Josef Schlehofer|2026-12-25|batmand: show the output in test-version.sh
+ad2743f|Josef Schlehofer|2026-12-25|batmand: warn when iptables is missing
+cd0ecc5|Josef Schlehofer|2026-12-25|batmand: add an enabled option
+1cc2051|Josef Schlehofer|2026-12-25|batmand: put an interface that is up first
+129a64e|Josef Schlehofer|2026-12-25|batmand: restart when an interface comes back
+d7fecb1|Josef Schlehofer|2026-12-25|batmand: restart when an interface changes
+dc9b468|Josef Schlehofer|2026-12-25|batmand: respawn and log errors
+41462e7|Josef Schlehofer|2026-12-25|batmand: pass options as separate arguments
+21b01ca|Josef Schlehofer|2026-12-26|batmand: don't lose commands for the policy routing script
+ef21562|Josef Schlehofer|2026-12-26|batmand: announce a gateway only while it works
+06f43f3|Josef Schlehofer|2026-12-25|batmand: fix smaller problems with networks and leases
+e3fa359|Josef Schlehofer|2026-12-25|batmand: use all messages of a datagram
+d898110|Josef Schlehofer|2026-12-25|batmand: notice local networks that come up later
+
+> 共 19 条提交，仅展示前 15 条，[查看完整对比](https://github.com/openwrt/routing/compare/e6ce3af430da766998bcc8c4f6126e2892f60743...519acc39b13a55272937b13dee6c837c9dba1a8d)。
 
 </details>
 
