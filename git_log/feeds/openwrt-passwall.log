@@ -1,13 +1,27 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/bb5fc7c88a826a9fac4d3a018cee0d4e152ca696...4458257edd9a5a2c9dd6b2997d1dccd171aa240e)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4458257edd9a5a2c9dd6b2997d1dccd171aa240e...43f674c1e0ee453ab2e4e75de2dc9a63b81d385b)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-4458257|lwbwrt|2026-12-26|luci: improve mobile status card layout and prevent theme style conflicts
-e32f9c4|lwbwrt|2026-12-26|luci: bump 26.12.26
-aca51ff|lwbwrt|2026-12-26|luci: enable node IP bypass when iptables-mod-extra is missing
+43f674c|David Mandy|2026-12-31|ci: optimize container code
+f41abc6|lwbwrt|2026-12-31|luci: fix DHCP hosts file permissions for dnsmasq
+d552496|lwbwrt|2026-12-31|luci: update default settings script
+8be6e1a|lwbwrt|2026-12-31|luci: fix service restart and leak protection during core updates
+b37744b|lwbwrt|2026-12-31|luci: Redraw DNS and HAProxy status icon
+746f1f0|ohbaby30|2026-12-31|luci: decode the VLESS ID when importing share links
+b66a9a2|lwbwrt|2026-12-31|luci: regenerate HAProxy config safely and respect descriptor limits
+a1ae152|lwbwrt|2026-12-31|luci: migrate Xray outbound protocol from freedom to direct
+41b4a6d|Claniel|2026-12-31|luci: keep unencoded characters in subscription links (#4554)
+8f8d06e|lwbwrt|2026-12-30|luci: improve language fallback when auto_lang is missing
+3009de2|lwbwrt|2026-12-30|luci: skip empty sing-box shunt rules
+a106e25|lwbwrt|2026-12-30|luci: fix Xray shunt rules and allow leastLoad expected=1
+53789dd|lwbwrt|2026-12-30|luci: preserve plus signs when parsing ss subscription links
+c69616d|Mita Hill|2026-12-30|luci: add reload leak protection for nftables (#4551)
+899c9be|lwbwrt|2026-12-30|luci: preserve upstream TTL for SmartDNS proxy and auto groups
+
+> 共 31 条提交，仅展示前 15 条，[查看完整对比](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/4458257edd9a5a2c9dd6b2997d1dccd171aa240e...43f674c1e0ee453ab2e4e75de2dc9a63b81d385b)。
 
 </details>
 

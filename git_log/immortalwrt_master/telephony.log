@@ -1,0 +1,13 @@
+<details> <summary> <b>telephony 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/openwrt/telephony/compare/06feffc2c154993f555b43756ef7db6dd7e58225...bbaeee9aa6d420e2767ceae73c2bdc0772a8d549)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+bbaeee9|Josef Schlehofer|2026-12-27|kamailio: add test-version.sh
+1f671d1|Josef Schlehofer|2026-12-26|kamailio: fix start on 32-bit targets
+394939c|Josef Schlehofer|2026-12-26|kamailio: update to 6.0.9
+
+</details>
+
