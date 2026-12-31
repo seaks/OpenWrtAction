@@ -1,19 +1,11 @@
 <details> <summary> <b>openwrt-passwall-packages 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/41ad6296c9fc754d91d9859bed47f266241934b1...d4699b5939f8b8bcee98798de12ada7af8815b1b)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/d4699b5939f8b8bcee98798de12ada7af8815b1b...e44861ad311a8674732960b05ff7c4bd25985eec)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-d4699b5|David Mandy|2026-12-31|sing-box: update to 1.14.13 (#814)
-05575ea|David Mandy|2026-12-31|smartdns: update to 48.5.20261230 (#812)
-565cdf1|David Mandy|2026-12-31|xray-core: update to 26.12.31 (#813)
-35e418b|David Mandy|2026-12-31|ci: support smartdns prerelease update
-e77c171|David Mandy|2026-12-31|v2ray-geosite: update to 202612302203 (#808)
-08d5d9b|David Mandy|2026-12-31|v2ray-geoip: update to 202612310016 (#810)
-dbfcde8|David Mandy|2026-12-29|sing-box: update to 1.14.12 (#807)
-d7933a0|David Mandy|2026-12-28|ci: update smartdns upstream resp
-1d5eb48|lwbwrt|2026-12-27|smartdns: update URL
+e44861a|David Mandy|2026-12-31|ci: optimize code Compile using the OpenWrt 25.12 SNAPSHOT branch. Reduce the occurrence of timeout issues.
 
 </details>
 
