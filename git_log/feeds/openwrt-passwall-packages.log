@@ -1,11 +1,11 @@
 <details> <summary> <b>openwrt-passwall-packages 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/d4699b5939f8b8bcee98798de12ada7af8815b1b...e44861ad311a8674732960b05ff7c4bd25985eec)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall-packages/compare/e44861ad311a8674732960b05ff7c4bd25985eec...3dbd5ed7947c55cd79f1f87324e1f90eedb6847d)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-e44861a|David Mandy|2026-12-31|ci: optimize code Compile using the OpenWrt 25.12 SNAPSHOT branch. Reduce the occurrence of timeout issues.
+3dbd5ed|David Mandy|2027-01-02|ci: optimize code
 
 </details>
 

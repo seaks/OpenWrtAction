@@ -1,0 +1,22 @@
+<details> <summary> <b>luci-theme-vantage 更新日志 :rocket: </b> </summary>
+
+#### [:mega: 更新日志.](https://github.com/anothaDev/luci-theme-vantage/compare/a57525fe9173e34999e7c04005c45a30f5198092...c086f5180d45d85df304327886ebf9faf26d578f)  
+:heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
+
+SHA|Author|Date|Message
+-|-|-|-
+c086f51|anothaDev|2027-01-01|Pin the Vantage 1.5.3 package checksums (#423)
+6d623aa|Eldhose|2027-01-02|Keep the CPU temperature from showing a Wi-Fi chip's (#422)
+5acb19b|anothaDev|2027-01-01|Prepare Vantage 1.5.3 (#421)
+c3dbc75|anothaDev|2027-01-01|Tighten the updater, pairing and CI after two security reviews (#420)
+9f4ab96|Eldhose|2027-01-02|Wait for Chromium's helpers before removing the E2E profile (#416)
+6626ee7|Eldhose|2027-01-02|Count a client away for over five minutes as a new join (#415)
+0fcc257|anothaDev|2027-01-01|Name IPv4 when an uplink provider sends only its IPv4 share (#414)
+64de3b4|anothaDev|2027-01-01|Bring the roadmap up to date with 1.5.2 (#413)
+36d8b25|anothaDev|2027-01-01|Read non-duplicate /sys/class/hwmon temperature sensors in luci.vantage thermal (#412)
+297ea7d|anothaDev|2027-01-01|Isolate proxy paths in libuci plugin fixture and handle long TMPDIR (#411)
+5f54e14|anothaDev|2027-01-01|Keep Wired count stable when a Wi-Fi client leaves a paired AP (#410)
+61d285b|Andrei|2027-01-01|Theme: add a sidebar icon for Advanced Reboot (#408)
+
+</details>
+

@@ -1,13 +1,20 @@
 <details> <summary> <b>openwrt-passwall 更新日志 :rocket: </b> </summary>
 
-#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/43f674c1e0ee453ab2e4e75de2dc9a63b81d385b...b68d07151acf7ececda2e00194d337a77bdf3562)  
+#### [:mega: 更新日志.](https://github.com/Openwrt-Passwall/openwrt-passwall/compare/b68d07151acf7ececda2e00194d337a77bdf3562...16e92a93511dbc362f78993f0aa08c38cfbea555)  
 :heavy_exclamation_mark: 列表仅显示最新的 15 条提交日志。  
 
 SHA|Author|Date|Message
 -|-|-|-
-b68d0715|lwbwrt|2026-12-31|luci: bump 27.1.1
-581fcee5|David Mandy|2026-12-31|ci: optimize container code
-43f674c1|David Mandy|2026-12-31|ci: optimize container code
+16e92a9|lwbwrt|2027-01-02|luci: xray: prioritize balancer loopback rules over shunt rules
+ee51e63|lwbwrt|2027-01-02|luci: avoid DNS blocking for conditional blackhole rules
+be3a5e5|lwbwrt|2027-01-02|luci: fix shunt rule validation for Xray and sing-box
+5497f6c|David Mandy|2027-01-02|ci: optimize code Optimize OpenWrt SDK download speeds and add support for executing custom scripts.
+8509b4e|lwbwrt|2027-01-01|luci: improve XHTTP support
+ef6d26b|lwbwrt|2027-01-01|luci: add tabs to advanced settings
+62bb4ac|lwbwrt|2027-01-01|luci: fix inconsistent indentation in rule update logs
+a5fafec|lwbwrt|2027-01-01|firewall: preserve Tailscale mark bits in transparent proxy rules
+314953a|Mita Hill|2027-01-01|app.sh: log when proxy core is ready in wait_core_ready (#4556)
+c8db96e|Mita Hill|2027-01-01|app.sh: default v2ray_dns_mode to tcp in acl_app and run_singbox (#4555)
 
 </details>
 
